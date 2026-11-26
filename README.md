@@ -3,7 +3,7 @@
 Final-year **Computer and Information Sciences** student at IIE Emeris, Cape Town, and an aspiring **data analyst**. I like turning messy data into clear answers, and building the software that data lives in.
 
 - 📊 Focus: data analytics, SQL, cloud data services (Azure, Firestore)
-- 🎓 82.5% average, with 19 distinctions from 20 modules
+- 🎓 83.0% average, with 23 distinctions from 24 modules
 - 🧑‍🏫 I tutor a class of 40 students every week across 6 programming modules
 - 💬 Interested in finance, consumer behaviour, and what our data says about us
 - 🌐 Portfolio: **[letlhogonolo-kgatshe.github.io](https://letlhogonolo-kgatshe.github.io/)** · [LinkedIn](https://www.linkedin.com/in/letlhogonolo-kgatshe-69aa2a2b7/)
