@@ -4,7 +4,7 @@ Final-year **Computer and Information Sciences** student at IIE Emeris, Cape Tow
 
 - 📊 Focus: data analytics, SQL, cloud data services (Azure, Firestore)
 - 🎓 83.0% average, with 23 distinctions from 24 modules
-- 🧑‍🏫 I tutor a class of 40 students every week across 6 programming modules
+- 🧑‍🏫 Tutored a class of 40 students every week across 6 programming modules (2025–2026)
 - 💬 Interested in finance, consumer behaviour, and what our data says about us
 - 🌐 Portfolio: **[letlhogonolo-kgatshe.github.io](https://letlhogonolo-kgatshe.github.io/)** · [LinkedIn](https://www.linkedin.com/in/letlhogonolo-kgatshe-69aa2a2b7/)
 
