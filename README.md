@@ -12,6 +12,7 @@ Final-year **Computer and Information Sciences** student at IIE Emeris, Cape Tow
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Ubuntu Vision**](https://github.com/Letlhogonolo-Kgatshe/Ubuntu-Vision) | Android AI assistant for Meta smart glasses or the phone camera, with offline translation between nine South African languages and an assistive mode ([demo](https://youtu.be/pHWRcvuoYXY) · [case study](https://letlhogonolo-kgatshe.github.io/projects/ubuntu-vision.html)) | Kotlin · Android · ONNX |
 | [**Smart-X**](https://github.com/Letlhogonolo-Kgatshe/smartx-iot-gateway) | IoT telemetry ingestion with anomaly ranking, forecasting, self-healing mesh routing and 676 tests ([case study](https://letlhogonolo-kgatshe.github.io/projects/smartx.html)) | ASP.NET Core · Blazor · Docker |
 | [**Collective**](https://github.com/Letlhogonolo-Kgatshe/collective) | Android marketplace, transport board and messaging app for Cape Town students, with offline mode and 237 tests ([case study](https://letlhogonolo-kgatshe.github.io/projects/collective.html)) | Kotlin · Compose · Firebase |
 | [**HustleHub+**](https://github.com/Letlhogonolo-Kgatshe/hustlehub-plus) | Team-built secure freelance marketplace; my part was the income dashboard, the Newman API suite and login security fixes ([case study](https://letlhogonolo-kgatshe.github.io/projects/hustlehub-plus.html)) | React · Express · MongoDB · Docker |
